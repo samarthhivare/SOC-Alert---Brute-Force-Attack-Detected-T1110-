@@ -15,7 +15,7 @@ SOC Threat Detection Lab: Simulating an SMB Brute-Force password attack using Ka
 
 
 ### Attack Simulation (Kali Linux)
-Simulated an automated dictionary attack targeting the `Administrator` account over SMB (Port 445) using NetExec (`nxc`) and the `rockyou.txt` wordlist:
+Simulated an automated dictionary attack targeting the `Administrator` account over SMB (Port 445) using (crackmapexec) and the `rockyou.txt` wordlist:
 
 --- bash
 crackmapexec smb 192.168.233.132 -u Administrator -p /usr/share/wordlists/rockyou.txt
